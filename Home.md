@@ -10,3 +10,8 @@ https://www.heise.de/newsticker/meldung/Private-Repositories-auf-GitHub-nun-kost
 Wieviele Mitarbeiter (Collaborators) können pro Repo mitwirken ?
 
 Bei öffentlichen Projekten beliebig viele, bei privaten jeweils 3
+
+Wem gehört github ? 
+
+Seit 2018 ist gehört github microsoft
+
